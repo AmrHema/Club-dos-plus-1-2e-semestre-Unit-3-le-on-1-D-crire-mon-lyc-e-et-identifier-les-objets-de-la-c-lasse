@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRAVO! en français</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #e67e22;
+            --masculin-color: #3498db;
+            --feminin-color: #e91e63;
+            --verbe-color: #27ae60;
+            --expr-color: #8e44ad;
+            --bg-color: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-bottom: 5px solid var(--primary-color);
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            color: #7f8c8d;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .section-title {
+            margin: 40px 0 20px 0;
+            padding: 12px 20px;
+            background: #fff;
+            border-radius: 10px;
+            display: inline-block;
+            box-shadow: 3px 3px 0px var(--primary-color);
+            font-size: 1.4rem;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .card:active {
+            transform: scale(0.95);
+        }
+
+        .fr {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .ar {
+            color: #7f8c8d;
+            font-size: 1rem;
+        }
+
+        /* تنسيق الألوان حسب النوع */
+        .masculin-card { border-right: 6px solid var(--masculin-color); }
+        .masculin-card .fr { color: var(--masculin-color); }
+
+        .feminin-card { border-right: 6px solid var(--feminin-color); }
+        .feminin-card .fr { color: var(--feminin-color); }
+
+        .verbe-card { border-right: 6px solid var(--verbe-color); }
+        .verbe-card .fr { color: var(--verbe-color); }
+
+        .expr-card { border-right: 6px solid var(--expr-color); }
+        .expr-card .fr { color: var(--expr-color); }
+
+        @media (max-width: 600px) {
+            .grid-container { grid-template-columns: repeat(2, 1fr); }
+            header h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>BRAVO! en français</h1>
+        <p>Club @dos plus 1 - 2e semestre -Unité 3 -  leçon 1 Décrire mon lycée et identifier les objets de la c lasse</p>
+    </header>
+
+    <main id="content">
+        </main>
+
+    <script>
+        const data = [
+            {
+                title: "Noms masculins - أسماء مذكرة",
+                class: "masculin-card",
+                words: [
+                    {fr: "un lycée", ar: "مدرسة ثانوي"}, {fr: "un lycéen", ar: "طالب ثانوي"},
+                    {fr: "un contrôle", ar: "اختبار"}, {fr: "un examen", ar: "امتحان"},
+                    {fr: "un objet", ar: "شيء"}, {fr: "un repas", ar: "وجبة"},
+                    {fr: "un déjeuner", ar: "غداء"}, {fr: "un restaurant", ar: "مطعم"},
+                    {fr: "un portemanteau", ar: "شماعة بالطو"}, {fr: "un lieu", ar: "مكان"},
+                    {fr: "un espace", ar: "مساحة"}, {fr: "un lecteur", ar: "قارئ"},
+                    {fr: "un laboratoire", ar: "معمل"}, {fr: "un vélo", ar: "دراجة"}
+                ]
+            },
+            {
+                title: "Noms féminins - أسماء مؤنثة",
+                class: "feminin-card",
+                words: [
+                    {fr: "une carte", ar: "خريطة"}, {fr: "une description", ar: "وصف"},
+                    {fr: "une partie", ar: "جزء"}, {fr: "une piscine", ar: "حمّام سباحة"},
+                    {fr: "une cantine", ar: "كانتين"}, {fr: "une bibliothèque", ar: "مكتبة"},
+                    {fr: "la lecture", ar: "القراءة"}, {fr: "une plante", ar: "نبات"},
+                    {fr: "une grille", ar: "سياج/سور"}, {fr: "une famille", ar: "عائلة"},
+                    {fr: "la gymnastique", ar: "التربية البدنية"}, {fr: "une récréation", ar: "فسحة"},
+                    {fr: "une fois", ar: "مرة"}, {fr: "une photo", ar: "صورة"},
+                    {fr: "une bande dessinée", ar: "قصة مصورة"}, {fr: "les mathématiques", ar: "الرياضيات"},
+                    {fr: "des affaires", ar: "أغراض"}, {fr: "des recherches", ar: "أبحاث"}
+                ]
+            },
+            {
+                title: "Verbes - أفعال",
+                class: "verbe-card",
+                words: [
+                    {fr: "prendre", ar: "يتناول"}, {fr: "manger", ar: "يأكل"},
+                    {fr: "jouer", ar: "يلعب"}, {fr: "étudier", ar: "يذاكر"},
+                    {fr: "aider", ar: "يساعد"}, {fr: "arriver", ar: "يصل"},
+                    {fr: "faire", ar: "يمارس"}, {fr: "décrire", ar: "يصف"},
+                    {fr: "informer", ar: "يخبر"}, {fr: "faire tomber", ar: "يسقط"}
+                ]
+            },
+            {
+                title: "Expressions & Adjectifs - تعبيرات وصفات",
+                class: "expr-card",
+                words: [
+                    {fr: "idéal", ar: "مثالي"}, {fr: "moderne", ar: "حديث"},
+                    {fr: "absent", ar: "غائب"}, {fr: "content", ar: "مسرور"},
+                    {fr: "propre", ar: "نظيف"}, {fr: "tôt", ar: "مبكراً"},
+                    {fr: "à l'heure", ar: "في الموعد"}, {fr: "tard", ar: "متأخر"},
+                    {fr: "devant", ar: "أمام"}, {fr: "d'accord", ar: "موافق"},
+                    {fr: "en plus", ar: "بالإضافة"}, {fr: "aujourd'hui", ar: "اليوم"},
+                    {fr: "seulement", ar: "فقط"}, {fr: "surfer sur Internet", ar: "يتصفح النت"}
+                ]
+            }
+        ];
+
+        const contentDiv = document.getElementById('content');
+
+        data.forEach(section => {
+            const title = document.createElement('div');
+            title.className = 'section-title';
+            title.innerText = section.title;
+            contentDiv.appendChild(title);
+
+            const grid = document.createElement('div');
+            grid.className = 'grid-container';
+
+            section.words.forEach(word => {
+                const card = document.createElement('div');
+                card.className = `card ${section.class}`;
+                card.innerHTML = `
+                    <span class="fr">${word.fr}</span>
+                    <span class="ar">${word.ar}</span>
+                `;
+                
+                card.addEventListener('click', () => {
+                    speak(word.fr);
+                });
+                
+                grid.appendChild(card);
+            });
+
+            contentDiv.appendChild(grid);
+        });
+
+        function speak(text) {
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'fr-FR';
+            utterance.rate = 0.85; 
+            window.speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
